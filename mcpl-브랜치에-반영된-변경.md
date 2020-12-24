@@ -1,1 +1,1 @@
-1. [Kind classification](https://github.com/mcpl-sympy/sympy/pull/12). SymPy의 [#20549](https://github.com/sympy/sympy/pull/20549) PR로 진행중.
+현재 해당 없음
