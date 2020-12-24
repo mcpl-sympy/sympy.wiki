@@ -1,1 +1,1 @@
-현재 해당 없음
+1. [Polyadic predicate](https://github.com/mcpl-sympy/sympy/pull/13) : `assumptions` 모듈의 `Predicate`를 개편. SymPy의 [#20656](https://github.com/sympy/sympy/pull/20656) PR로 진행중.
