@@ -24,6 +24,8 @@
 
 예를 들어, Map 인스턴스의 codomain이 S.Reals라면 codomain에 대응하는 kind는 NumberKind임. 따라서 MatrixKind에 대응하는 codomain을 갖는 map과 곱해지거나 할 수 있음.
 
+또한 미분, 적분 등의 연산 역시 Map 기반으로 새롭게 구현되어야 할 것이다. 현재 Derivative 클래스는 "f(x,y)를 x로 미분"이라는 expression 기반 미분을 구현하고 있는데, 이를 Map 기반의 미분은 "f를 0번째 argument로 미분" 과 같은 형식이 될 것임.
+
 
 # NDimArray 관련
 
