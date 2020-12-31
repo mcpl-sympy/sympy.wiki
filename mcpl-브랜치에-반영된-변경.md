@@ -19,6 +19,10 @@ PR 링크가 걸리지 않은 내용은 아직 반영되지 않았으며 구상 
 
 목표 : SymPy의 kind를 기반으로 객체를 수학적으로 분류. Add, Mul, Pow 클래스와 연계해 안정적이고 확장 가능한 연산 체계 구축. (=postprocessor의 제거)
 
+## Kind dispatcher
+
+오브젝트의 연산 결과가 어떤 kind를 가질지 결정하는 dispatcher 구현. SymPy의 PR [#20659](https://github.com/sympy/sympy/pull/20659)로 진행중.
+- 현 repo 해당 PR : [#26](https://github.com/mcpl-sympy/sympy/pull/26)
 
 # Map 관련
 
