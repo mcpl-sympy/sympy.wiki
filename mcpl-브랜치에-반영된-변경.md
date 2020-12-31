@@ -11,7 +11,7 @@ PR 링크가 걸리지 않은 내용은 아직 반영되지 않았으며 구상 
 
 ## Binary relation
 
-`Q.eq` 등의 구현. Polyadic predicate PR의 후속 PR. 그 밖에도 boolean function의 refine을 가능하게 함.
+Polyadic predicate PR의 후속 PR. `Q.eq` 등의 구현. 그 밖에도 boolean function의 refine을 가능하게 함.
 - 현 repo 해당 PR : [#20](https://github.com/mcpl-sympy/sympy/pull/20), [#21](https://github.com/mcpl-sympy/sympy/pull/21), [#22](https://github.com/mcpl-sympy/sympy/pull/22), [#23](https://github.com/mcpl-sympy/sympy/pull/23), [#24](https://github.com/mcpl-sympy/sympy/pull/24), [#25](https://github.com/mcpl-sympy/sympy/pull/25)
 
 
