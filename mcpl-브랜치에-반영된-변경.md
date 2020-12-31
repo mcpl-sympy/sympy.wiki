@@ -1,6 +1,6 @@
 #  Predicate 관련
 
-목표 : 등식, 부등식 등을 Predicate로 구현하고, boolean 연산 및 fact management와 융합.
+목표 : 등식, 부등식 등을 Predicate로 구현하고, boolean 연산 및 assumption 모듈의 fact management와 융합.
 
 ## Polyadic predicate
 
