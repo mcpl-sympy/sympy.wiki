@@ -6,7 +6,7 @@ PR 링크가 걸리지 않은 내용은 아직 반영되지 않았으며 구상 
 
 ## Polyadic predicate
 
-`assumptions` 모듈의 `Predicate`를 개편. SymPy의 [#20656](https://github.com/sympy/sympy/pull/20656) PR로 진행중. 
+`assumptions` 모듈의 `Predicate`를 개편. SymPy의 [#20656](https://github.com/sympy/sympy/pull/20656) PR로 진행중. 원본 브랜치 [polyadic_predicate](https://github.com/JSS95/sympy/tree/polyadic_predicate).
 - 현 repo 해당 PR : [#13](https://github.com/mcpl-sympy/sympy/pull/13), [#14](https://github.com/mcpl-sympy/sympy/pull/14), [#15](https://github.com/mcpl-sympy/sympy/pull/15)
 
 ## Binary relation
