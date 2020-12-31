@@ -21,7 +21,7 @@ Polyadic predicate PR의 후속 PR. `Q.eq` 등의 구현. 그 밖에도 boolean 
 
 ## Kind dispatcher
 
-오브젝트의 연산 결과가 어떤 kind를 가질지 결정하는 dispatcher 구현. `Mul.kind` 역시 구현함. SymPy의 PR [#20659](https://github.com/sympy/sympy/pull/20659)로 진행중. 원본 브랜치 [assocop_kind](https://github.com/JSS95/sympy/tree/assocop_kind)
+오브젝트의 연산 결과가 어떤 kind를 가질지 결정하는 dispatcher 구현. `Mul.kind` 역시 구현함. SymPy의 PR [#20659](https://github.com/sympy/sympy/pull/20659)로 진행중. 원본 브랜치 [assocop_kind].(https://github.com/JSS95/sympy/tree/assocop_kind)
 - 현 repo 해당 PR : [#26](https://github.com/mcpl-sympy/sympy/pull/26)
 
 # Map 관련
