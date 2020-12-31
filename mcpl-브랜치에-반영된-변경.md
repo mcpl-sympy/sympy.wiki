@@ -2,4 +2,4 @@
     - 해당 PR : [#13](https://github.com/mcpl-sympy/sympy/pull/13), [#14](https://github.com/mcpl-sympy/sympy/pull/14), [#15](https://github.com/mcpl-sympy/sympy/pull/15)
 
 2. Binary relation : `Q.eq` 등의 구현. Polyadic predicate PR의 후속 PR.
-    - 해당 PR : [#20](https://github.com/mcpl-sympy/sympy/pull/20), [#21](https://github.com/mcpl-sympy/sympy/pull/21)
+    - 해당 PR : [#20](https://github.com/mcpl-sympy/sympy/pull/20), [#21](https://github.com/mcpl-sympy/sympy/pull/21), [#22](https://github.com/mcpl-sympy/sympy/pull/22)
