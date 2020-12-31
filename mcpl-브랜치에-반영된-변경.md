@@ -23,3 +23,22 @@
 목표 : 각각의 함수를 Function 클래스의 서브클래스 대신, Map 클래스의 인스턴스로 구현하기. 개략적인 디자인은 Predicate를 참고. 또한 codomain에 해당하는 kind를 바탕으로 함수간의 덧셈, 뺄셈 등을 구현해서 함수공간을 구현하기.
 
 예를 들어, Map 인스턴스의 codomain이 S.Reals라면 codomain에 대응하는 kind는 NumberKind임. 따라서 MatrixKind에 대응하는 codomain을 갖는 map과 곱해지거나 할 수 있음.
+
+
+# NDimArray 관련
+
+matrices 모듈의 MatExpr처럼, ArrayExpr 클래스를 기반으로 ArrayAdd 등 다양한 클래스를 만들기.
+
+주의 : ArrayMul 클래스는 스칼라와 array간의 곱셈만을 다루어야 함. Array에는 행렬곱에 대응하는 곱셈은 없으며 텐서곱과 축약만이 있음을 주의. 내적, 외적, double dot product등은 텐서곱과 축약만을 이용해 나타낼 수 있으므로 array 관점에서는 굳이 클래스를 구현할 필요가 없을 듯 함.
+
+또, inner product와 dot product 구분에 주의. Inner product는 bilinear form이므로, vector 관점에서는 dot product가 inner product이지만 dyad 관점에서는 double dot product가 inner product임.
+
+
+# Diffgeom 관련
+
+Diffgeom 모듈을 개선하기. Diffgeom 모듈에서는 함수간의 연산이 symbol과 rcall을 이용해 편법으로 구현되어 있는데, 이것은 반드시 개선되어야 함. Map간의 연산을 기반으로 함수간의 연산을 구현하고, 내적, 외적 double dot product 등을 구현하기. 텐서 미적분 또한 이 모듈에서 구현되어야 함.
+
+
+# 그 후?
+
+Diffgeom 개선까지 끝나면 유체역학에 필요한 모든 개념은 다 구현되었을 것이다. FEniCS의 UFL과의 연계 또한 어렵지 않게 가능할 것임. 그 후에도 (수학적 흥미로) 구현을 생각해 본 주제는 위상수학 및 해석학 구현 (`Q.compact` 같은 predicate를 구현하면 멋질 것임), 미분방정식 개선 등이 있으나 자세한 계획은 세운 바 없다.
