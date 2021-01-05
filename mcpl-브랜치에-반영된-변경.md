@@ -6,7 +6,7 @@
 
 ## Binary relation
 
-`Q.eq` 등의 구현. 그 밖에도 boolean function의 refine을 가능하게 함. 원본 브랜치 [binrel_complete](https://github.com/JSS95/sympy/tree/binrel_complete)이며, 여러 PR로 쪼개어 SymPy에 반영할 예정.
+`Q.eq` 등의 구현. 그 밖에도 boolean function의 refine을 가능하게 함. 원본 브랜치 [binrel_complete](https://github.com/JSS95/sympy/tree/binrel_complete)이며, 여러 PR로 쪼개어 SymPy에 반영할 예정. SymPy에 반영되는 버전은 여러 변경이 가해질 것이므로 주의 필요.
 - 현 repo 해당 PR : [#20](https://github.com/mcpl-sympy/sympy/pull/20), [#21](https://github.com/mcpl-sympy/sympy/pull/21), [#22](https://github.com/mcpl-sympy/sympy/pull/22), [#23](https://github.com/mcpl-sympy/sympy/pull/23), [#24](https://github.com/mcpl-sympy/sympy/pull/24), [#25](https://github.com/mcpl-sympy/sympy/pull/25)
 
 
